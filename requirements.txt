@@ -1,0 +1,9 @@
+# Runtime: Python 3.9 ~ 3.12, Windows / macOS / Linux
+# CPU is enough; install CUDA build of PyTorch if an NVIDIA GPU is available.
+
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python-headless>=4.8.0
+Pillow>=9.5.0
+numpy>=1.24.0
+matplotlib>=3.7.0
