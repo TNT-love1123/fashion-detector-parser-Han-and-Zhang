@@ -6,8 +6,7 @@
 **成员二：** 韩锦萍 / 2404300208（人工智能 12402）
 **指导教师：** 杨凯
 
-源代码仓库（公开）：`<在此填写 GitHub 仓库地址，例如 https://github.com/your-name/fashion-detector-parser>`
-
+源代码仓库（公开）：https://github.com/TNT-love1123/fashion-detector-parser-Han-and-Zhang.git
 ---
 
 ## 一、项目简介
